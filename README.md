@@ -34,11 +34,10 @@ A responsive frontend UI for an online learning platform with a modern design.
 - HTML5
 - CSS3
 - JavaScript (ES6+)
-- Tailwind CSS
 - Responsive Web Design
 - Flexbox
 - CSS Grid
-
+- 
 ### Programming Languages
 - Python
 - C
