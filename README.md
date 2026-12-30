@@ -1,6 +1,10 @@
-# Hey there 👋 I'm Nitin Mishra
+<div align="center">
 
-### 💻 Frontend Developer | 🎓 BCA Student | 🚀 Full-Stack Developer in the Making
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:F72585,100:00F5D4&height=200&section=header&text=Nitin%20Mishra&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35)
+
+[![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Nitin+%F0%9F%91%8B;Frontend+Developer;BCA+Student;Full-Stack+Developer+in+the+Making)](https://github.com/NitinMishra6398)
+
+</div>
 
 > **I don't just write code. I turn ideas into experiences people enjoy using.** ✨
 
@@ -42,6 +46,10 @@ To become a Full-Stack Software Developer and build web applications that leave 
 ![](https://streak-stats.demolab.com/?user=NitinMishra6398&theme=neon&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=NitinMishra6398&theme=neon&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+## 🐍 Contribution Snake
+
+![Snake eating my contributions](https://raw.githubusercontent.com/NitinMishra6398/NitinMishra6398/output/snake.svg)
+
 ## 🏆 GitHub Trophies
 
 ![](https://github-profile-trophy.vercel.app/?username=NitinMishra6398&theme=neon&no-frame=false&no-bg=false&margin-w=4)
@@ -63,5 +71,7 @@ To become a Full-Stack Software Developer and build web applications that leave 
 ⭐ **Liked what you saw?** Explore my repos, drop a star and say hello. Great things start with a conversation! 🚀
 
 [![](https://komarev.com/ghpvc/?username=NitinMishra6398&icon=9&color=8)](https://visitcount.itsvg.in)
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,100:F72585&height=120&section=footer)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
